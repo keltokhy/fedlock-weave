@@ -1,0 +1,16 @@
+{
+  "model": "eltokh7/weave-8b-v0.1",
+  "hardware": "1x NVIDIA B200 ($6.25/hr)",
+  "n_speeches": 3931,
+  "method": "4-window full-text 1-pass (zero truncation)",
+  "inf_sec": 291.4,
+  "inf_min": 4.86,
+  "est_b200_usd": 0.51,
+  "total_rooms": 804,
+  "total_pairs": 146217,
+  "quarterly_spearman_vs_llama70b": 0.9747,
+  "quarterly_pearson_vs_llama70b": 0.9689,
+  "speech_spearman_vs_llama70b": 0.8644,
+  "post2020_spearman_vs_llama70b": 0.9,
+  "speaker_era_adj_rho": 0.8363
+}

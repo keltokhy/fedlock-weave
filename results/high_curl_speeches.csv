@@ -1,0 +1,31 @@
+id,date,year,speaker,title,weave_score,llama70b_v3,node_curl
+fomc_parquet\20081113_Charles_I_Plosser_Some_Thoughts_on_the_Economy_and_Financi.txt,2008-11-13,2008,Charles I Plosser,Some Thoughts on the Economy and Financial Regulatory Reform,56.58,49.4,3.713
+fomc_parquet\20110926_James_Bullard_Americas_Investment_Problem_and_Monetary.txt,2011-09-26,2011,James Bullard,America's Investment Problem and Monetary Policy,50.29,44.16,3.5875
+fomc_parquet\20160405_Charles_L_Evans_The_Implications_of_Slow_Growth_for_Mone.txt,2016-04-05,2016,Charles L Evans,The Implications of Slow Growth for Monetary Policy,55.23,54.1,3.4352
+fomc_parquet\20101108_James_Bullard_QE2_in_Five_Easy_Pieces.txt,2010-11-08,2010,James Bullard,QE2 in Five Easy Pieces,47.04,37.42,3.3604
+fomc_parquet\20210729_Jerome_H_Powell_FOMC_Press_Conference_2021-07-28.txt,2021-07-29,2021,Jerome H Powell,FOMC Press Conference 2021-07-28,47.03,46.25,3.3508
+fomc_parquet\20120925_Charles_I_Plosser_Economic_Outlook_and_Monetary_Policy.txt,2012-09-25,2012,Charles I Plosser,Economic Outlook and Monetary Policy,51.93,52.07,3.3411
+fomc_parquet\20130516_Charles_I_Plosser_A_Perspective_on_the_US_Economic_Outlook.txt,2013-05-16,2013,Charles I Plosser,A Perspective on the US Economic Outlook and Monetary Policy,52.19,55.21,3.3284
+fomc_parquet\20100407_Thomas_M_Hoenig_What_About_Zero.txt,2010-04-07,2010,Thomas M Hoenig,What About Zero?,56.51,62.1,3.2863
+bis\20050209_Timothy_F_Geithner_Timothy_F_Geithner_Further_investments_t.txt,2005-02-09,2005,Timothy F Geithner,Timothy F Geithner: Further investments to strengthen the financial system,58.42,56.43,3.242
+fomc_parquet\19980120_Edward_G_Boehne_1998_Economic_Outlook.txt,1998-01-20,1998,Edward G Boehne,1998 Economic Outlook,55.72,51.91,3.2367
+fomc_parquet\20170921_Janet_L_Yellen_FOMC_Press_Conference_2017-09-20.txt,2017-09-21,2017,Janet L Yellen,FOMC Press Conference 2017-09-20,53.33,54.59,3.2364
+fomc_parquet\19960605_William_J_McDonough_The_Performance_of_the_National_and_Regi.txt,1996-06-05,1996,William J McDonough,The Performance of the National and Regional Economies,54.91,59.86,3.2336
+regional_fed\boston\2023-09-22_Susan_M_Collins_Perspectives_on_the_Economy.txt,2023-09-22,2023,Susan M Collins,Perspectives on the Economy,55.8,60.66,3.2284
+fomc_parquet\20070117_Janet_L_Yellen_The_US_Economy_in_2007_Prospects_and_Puz.txt,2007-01-17,2007,Janet L Yellen,The US Economy in 2007: Prospects and Puzzles,53.74,56.08,3.2259
+regional_fed\boston\2023-01-19_Susan_M_Collins_The_National_and_Regional_Economy_Navigating_Near-.txt,2023-01-19,2023,Susan M Collins,The National and Regional Economy: Navigating Near-term Changes and Long-term Challenges,55.43,62.29,3.2238
+regional_fed\sf\2014-06_John_C_Williams_Monetary_Policy_Financial_Stability.txt,2014,2014,John C Williams,Monetary Policy Financial Stability,52.29,52.88,3.2174
+fomc_parquet\20121004_James_Bullard_Price_Level_Targeting_The_Fed_Has_It_Abo.txt,2012-10-04,2012,James Bullard,Price Level Targeting: The Fed Has It About Right,52.35,49.05,3.2132
+bis\19970723_Alice_M_Rivlin_Ms_Rivlin_reports_on_the_positive_perfor.txt,1997-07-23,1997,Alice M Rivlin,"Ms. Rivlin reports on the positive performance of the US economy and the policies needed to sustain growth in the future  (Central Bank Articles and Speeches, 23 Jul 97)",53.97,48.18,3.2098
+fomc_parquet\20120206_James_Bullard_Inflation_Targeting_in_the_USA.txt,2012-02-06,2012,James Bullard,Inflation Targeting in the USA,55.15,60.23,3.2087
+fomc_parquet\20150810_Dennis_P_Lockhart_A_Story_of_Economic_Progress.txt,2015-08-10,2015,Dennis P Lockhart,A Story of Economic Progress,53.69,54.21,3.1977
+fomc_parquet\20110504_John_C_Williams_Maintaining_Price_Stability_in_a_Global_.txt,2011-05-04,2011,John C Williams,Maintaining Price Stability in a Global Economy,52.66,48.92,3.1924
+fed\governors\252014_Governor_Daniel_K_Tarullo_Monetary_Policy_and_Financial_Stability.txt,2014-02-25,2014,Daniel K Tarullo,Monetary Policy and Financial Stability,50.91,45.98,3.1796
+fomc_parquet\20210429_Jerome_H_Powell_FOMC_Press_Conference_2021-04-28.txt,2021-04-29,2021,Jerome H Powell,FOMC Press Conference 2021-04-28,44.4,34.46,3.1573
+fomc_parquet\20080512_Charles_L_Evans_Navigating_Market_Turmoil.txt,2008-05-12,2008,Charles L Evans,Navigating Market Turmoil,49.24,48.45,3.1462
+fomc_parquet\20170602_Patrick_T_Harker_The_Intrinsic_Value_of_Inclusive_Growth.txt,2017-06-02,2017,Patrick T Harker,The Intrinsic Value of Inclusive Growth,56.52,59.1,3.1444
+regional_fed\sf\2017-03_John_C_Williams_From_Sustained_Recovery_To_Sustainable_Growth_What.txt,2017,2017,John C Williams,From Sustained Recovery To Sustainable Growth What A Difference Four Years Makes,50.9,56.02,3.1409
+regional_fed\dallas\2014_Richard_W_Fisher_Excerpts_From_A_Conversation_About_Longhorns_Longn.txt,2014,2014,Richard W Fisher,"Excerpts From ""A Conversation About Longhorns, Longnecks and Liquidity: The Economy and the Course of Monetary Policy",58.52,59.62,3.1316
+fomc_parquet\20110326_James_Bullard_Reducing_Deflationary_Risk_in_the_US.txt,2011-03-26,2011,James Bullard,Reducing Deflationary Risk in the US,49.75,41.42,3.1298
+regional_fed\richmond\2014-07-08_Jeffrey_M_Lacker_Economic_Outlook_July_2014.txt,2014-07-08,2014,Jeffrey M Lacker,"Economic Outlook, July 2014",56.52,52.96,3.1253
+regional_fed\richmond\2012-10-15_Jeffrey_M_Lacker_Economic_Outlook_October_2012.txt,2012-10-15,2012,Jeffrey M Lacker,"Economic Outlook, October 2012",47.4,50.31,3.1179

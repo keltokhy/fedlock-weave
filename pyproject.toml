@@ -1,0 +1,24 @@
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[project]
+name = "fedlock-weave"
+version = "0.1.0"
+description = "Scoring 40 years of FOMC speeches on a hawk-to-dove scale with Weave-8B and validating against FRED"
+readme = "README.md"
+license = "CC-BY-NC-4.0"
+requires-python = ">=3.11"
+dependencies = [
+    "numpy>=1.26",
+    "scipy>=1.13",
+    "weave-ai @ git+https://github.com/keltokhy/weave.git",
+]
+
+[project.scripts]
+fedlock-score = "fedlock_weave.tournament:main"
+fedlock-eval = "fedlock_weave.macro_eval:main"
+fedlock-charts = "fedlock_weave.charts:main"
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/fedlock_weave"]
